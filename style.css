@@ -769,3 +769,12 @@ button:focus-visible{
   }
   .rodape__copy{ text-align: center; margin-top: 0.6rem; }
 }
+.marca__logo{
+  height: 44px;
+  width: auto;
+  display: block;
+}
+
+@media (max-width: 600px){
+  .marca__logo{ height: 36px; }
+}
