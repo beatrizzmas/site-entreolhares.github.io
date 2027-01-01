@@ -776,10 +776,10 @@ button:focus-visible{
 }
 
 @media (max-width: 600px){
-  .marca__logo{ height: 70px; }
+  .marca__logo{ height: 600px; }
 }
 .rodape__logo{
-  height: 60px;
+  height: 500px;
   width: auto;
   display: block;
 }
