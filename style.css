@@ -778,3 +778,8 @@ button:focus-visible{
 @media (max-width: 600px){
   .marca__logo{ height: 36px; }
 }
+.rodape__logo{
+  height: 38px;
+  width: auto;
+  display: block;
+}
